@@ -11,7 +11,11 @@ import SwiftUI
 struct FitnessGymAppApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            NavigationView{
+                OnBoardingScreen()
+                
+            }
+            .navigationViewStyle(.stack)
         }
     }
 }
